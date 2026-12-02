@@ -1,4 +1,4 @@
-# blood-cell-detection
+# blood-cell-classification
 
 ## Method/Approach
 
